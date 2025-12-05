@@ -23,16 +23,18 @@ public:
         std::iota(idx.begin(), idx.end(), 0);
 
         auto policy = std::execution::par_unseq;
+
         double local_c  = c;
         double local_dt = dt;
         double local_c2 = c2;
 
         // Laplacian update
         std::for_each(policy, idx.begin(), idx.end(),
-            [ud, lapd, R, C](size_t I) {
-                if (I < C || I >= (R-1)*C) return;
+            [=, ud=ud, lapd=lapd](size_t I) {
+                size_t i = I / C;
                 size_t j = I % C;
-                if (j == 0 || j == C-1) return;
+
+                if (i == 0 || i == R-1 || j == 0 || j == C-1) return;
 
                 lapd[I] = 0.5 * (
                     ud[I - C] + ud[I + C] +
@@ -43,20 +45,22 @@ public:
 
         // Velocity update
         std::for_each(policy, idx.begin(), idx.end(),
-            [vd, lapd, local_c, local_c2, local_dt, R, C](size_t I) {
-                if (I < C || I >= (R-1)*C) return;
+            [=, vd=vd, lapd=lapd](size_t I) {
+                size_t i = I / C;
                 size_t j = I % C;
-                if (j == 0 || j == C-1) return;
+
+                if (i == 0 || i == R-1 || j == 0 || j == C-1) return;
 
                 vd[I] += (local_c2 * lapd[I] - local_c * vd[I]) * local_dt;
             });
 
         // Displacement update
         std::for_each(policy, idx.begin(), idx.end(),
-            [ud, vd, local_dt, R, C](size_t I) {
-                if (I < C || I >= (R-1)*C) return;
+            [=, ud=ud, vd=vd](size_t I) {
+                size_t i = I / C;
                 size_t j = I % C;
-                if (j == 0 || j == C-1) return;
+
+                if (i == 0 || i == R-1 || j == 0 || j == C-1) return;
 
                 ud[I] += vd[I] * local_dt;
             });
@@ -83,27 +87,22 @@ public:
             idx.begin(), idx.end(),
             0.0,
             std::plus<>(),
-            [ud, vd, R, C](size_t I) {
-                if (I < C || I >= (R-1)*C) return 0.0;
+            [=, ud=ud, vd=vd](size_t I) {
+                size_t i = I / C;
                 size_t j = I % C;
-                if (j == 0 || j == C-1) return 0.0;
 
                 double kin = 0.5 * vd[I] * vd[I];
-                double Ex = 0.25 * (ud[I] - ud[I + 1]) * (ud[I] - ud[I + 1]);
-                double Ey = 0.25 * (ud[I] - ud[I - C]) * (ud[I] - ud[I - C]);
-
+                double Ex = (j+1<C) ? 0.25*(ud[I]-ud[I+1])*(ud[I]-ud[I+1]) : 0.0;
+                double Ey = (i+1<R) ? 0.25*(ud[I]-ud[I+C])*(ud[I]-ud[I+C]) : 0.0;
                 return kin + Ex + Ey;
             });
     }
 
-    // Added so mountainsolve.cpp compiles for GPU mode
     void solve() {
         while (t < 1.0) {
             step();
         }
     }
 
-    double sim_time() const {
-        return t;
-    }
+    double sim_time() const { return t; }
 };

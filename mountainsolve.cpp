@@ -7,19 +7,15 @@
 #if defined(USE_GPU)
 #include "MountainRangeGPU.hpp"
 using Solver = MountainRangeGPU;
-
 #elif defined(USE_OPENMP)
 #include "MountainRange.hpp"
 using Solver = MountainRange;
-
 #elif defined(USE_THREAD)
 #include "MountainRangeThreaded.hpp"
 using Solver = MountainRangeThreaded;
-
 #elif defined(USE_MPI)
 #include "MountainRangeMPI.hpp"
 using Solver = MountainRangeMPI;
-
 #else
 #include "MountainRange.hpp"
 using Solver = MountainRange;
@@ -39,9 +35,7 @@ namespace {
         }
     }
 
-    // Parse checkpoint interval from INTVL env var
-    [[maybe_unused]]
-    static double parse_interval_env() {
+    [[maybe_unused]] static double parse_interval_env() {
         const char* s = std::getenv("INTVL");
         if (!s || !*s) return -1.0;
         double v = std::atof(s);
@@ -58,7 +52,6 @@ int main(int argc, char **argv) {
 #else
         print("Solving mountain range equation (.mr files)");
 #endif
-
         print("`", argv[0], " --help` prints this message.");
     };
 
@@ -80,7 +73,14 @@ int main(int argc, char **argv) {
         print("Read input file: ", infile);
 
 #if defined(USE_GPU)
+        // ENERGY_ONLY works ONLY in GPU case
+        if (std::getenv("ENERGY_ONLY")) {
+            print("Total Energy: ", w.energy());
+            return 0;
+        }
+#endif
 
+#if defined(USE_GPU)
         double intvl = parse_interval_env();
         double next_chk = (intvl > 0.0 ? intvl : 1e300);
 
@@ -93,9 +93,7 @@ int main(int argc, char **argv) {
                 next_chk += intvl;
             }
         }
-
         print("Solved on GPU. Final sim time: ", w.time());
-
 #else
         w.solve();
         print("Solved on CPU. Final sim time: ", w.sim_time());
@@ -103,8 +101,8 @@ int main(int argc, char **argv) {
 
         w.write(outfile);
         print("Wrote output file: ", outfile);
-
         return 0;
+
     } catch(const std::exception &e) {
         print<to::stderr>("Error: ", e.what());
         return 1;
