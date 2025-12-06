@@ -260,40 +260,14 @@ CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.o : \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/ostream.tcc \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/istream \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/istream.tcc \
-  /home/cburdic1/scicomp/MountainRange.hpp \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/vector \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_uninitialized.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_vector.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_bvector.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/vector.tcc \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/fstream \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/codecvt.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cstdio \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/basic_file.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/c++io.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cstdio \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/fstream.tcc \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cerrno \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/filesystem \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/fs_fwd.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/chrono \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/chrono.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ratio \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cstdint \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/include/stdint.h \
   /usr/include/stdint.h /usr/include/bits/libc-header-start.h \
   /usr/include/bits/wordsize.h /usr/include/bits/stdint-uintn.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/chrono.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ratio \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/limits \
@@ -303,26 +277,22 @@ CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.o : \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/parse_numbers.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/fs_path.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/locale \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/locale_facets_nonio.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ctime \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/time_members.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/messages_members.h \
-  /usr/include/libintl.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/locale_facets_nonio.tcc \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/locale_conv.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/iomanip \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/quoted_string.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/sstream \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/alloc_traits.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/sstream.tcc \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/codecvt \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ext/concurrence.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/vector \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_uninitialized.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_vector.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_bvector.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/vector.tcc \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_algo.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/algorithmfwd.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_heap.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/uniform_int_dist.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_tempbuf.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/shared_ptr.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/shared_ptr_base.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/allocated_ptr.h \
@@ -330,18 +300,36 @@ CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.o : \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/unique_ptr.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ext/aligned_buffer.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ext/concurrence.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/align.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/fs_dir.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/fs_ops.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/charconv \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/chrono_io.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/iomanip \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/locale \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/locale_facets_nonio.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/ctime \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/time_members.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/messages_members.h \
+  /usr/include/libintl.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/codecvt.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/locale_facets_nonio.tcc \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/locale_conv.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/quoted_string.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/format \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/array \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/charconv \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/optional \
@@ -357,20 +345,11 @@ CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.o : \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/ranges_algobase.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/unicode.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_algo.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/algorithmfwd.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_heap.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/uniform_int_dist.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/stl_tempbuf.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/unicode-data.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cstring \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
-  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
-  /usr/include/string.h /usr/include/bits/libc-header-start.h \
+  /home/cburdic1/scicomp/MountainRange.hpp \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/omp.h \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/include/stddef.h \
-  /usr/include/strings.h \
-  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/include/stddef.h \
+  /home/cburdic1/scicomp/WaveOrthotope.hpp \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/cmath \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cmath \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
@@ -408,4 +387,16 @@ CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.o : \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/tr1/poly_laguerre.tcc \
   /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/tr1/riemann_zeta.tcc \
   /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/tr1/special_function_util.h \
-  /home/cburdic1/scicomp/binary_io.hpp 
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/fstream \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cstdio \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/basic_file.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/x86_64-pc-linux-gnu/bits/c++io.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cstdio \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/version.h \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/bits/fstream.tcc \
+  /vapps/rhel9/x86_64/gcc/14.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/14.1.0/../../../../include/c++/14.1.0/cerrno \
+  /vapps/rhel9/x86_64/nvhpc/24.5/gcc-14.1.0_cuda-12.4/Linux_x86_64/24.5/compilers/include/bits/c++config.h 

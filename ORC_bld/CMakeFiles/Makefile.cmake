@@ -108,5 +108,4 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/optimize.dir/DependInfo.cmake"
   "CMakeFiles/mountainsolve_serial.dir/DependInfo.cmake"
-  "CMakeFiles/mountainsolve_gpu.dir/DependInfo.cmake"
   )

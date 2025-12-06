@@ -65,7 +65,6 @@ CMAKE_BINARY_DIR = /home/cburdic1/scicomp/ORC_bld
 # The main recursive "all" target.
 all: CMakeFiles/optimize.dir/all
 all: CMakeFiles/mountainsolve_serial.dir/all
-all: CMakeFiles/mountainsolve_gpu.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -75,7 +74,6 @@ preinstall:
 # The main recursive "clean" target.
 clean: CMakeFiles/optimize.dir/clean
 clean: CMakeFiles/mountainsolve_serial.dir/clean
-clean: CMakeFiles/mountainsolve_gpu.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -85,7 +83,7 @@ clean: CMakeFiles/mountainsolve_gpu.dir/clean
 CMakeFiles/optimize.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/optimize.dir/build.make CMakeFiles/optimize.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/optimize.dir/build.make CMakeFiles/optimize.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cburdic1/scicomp/ORC_bld/CMakeFiles --progress-num=5,6 "Built target optimize"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cburdic1/scicomp/ORC_bld/CMakeFiles --progress-num=3,4 "Built target optimize"
 .PHONY : CMakeFiles/optimize.dir/all
 
 # Build rule for subdir invocation for target.
@@ -111,7 +109,7 @@ CMakeFiles/optimize.dir/clean:
 CMakeFiles/mountainsolve_serial.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cburdic1/scicomp/ORC_bld/CMakeFiles --progress-num=3,4 "Built target mountainsolve_serial"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cburdic1/scicomp/ORC_bld/CMakeFiles --progress-num=1,2 "Built target mountainsolve_serial"
 .PHONY : CMakeFiles/mountainsolve_serial.dir/all
 
 # Build rule for subdir invocation for target.
@@ -129,32 +127,6 @@ mountainsolve_serial: CMakeFiles/mountainsolve_serial.dir/rule
 CMakeFiles/mountainsolve_serial.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/clean
 .PHONY : CMakeFiles/mountainsolve_serial.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/mountainsolve_gpu.dir
-
-# All Build rule for target.
-CMakeFiles/mountainsolve_gpu.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cburdic1/scicomp/ORC_bld/CMakeFiles --progress-num=1,2 "Built target mountainsolve_gpu"
-.PHONY : CMakeFiles/mountainsolve_gpu.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/mountainsolve_gpu.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/cburdic1/scicomp/ORC_bld/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/mountainsolve_gpu.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/cburdic1/scicomp/ORC_bld/CMakeFiles 0
-.PHONY : CMakeFiles/mountainsolve_gpu.dir/rule
-
-# Convenience name for target.
-mountainsolve_gpu: CMakeFiles/mountainsolve_gpu.dir/rule
-.PHONY : mountainsolve_gpu
-
-# clean rule for target.
-CMakeFiles/mountainsolve_gpu.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/clean
-.PHONY : CMakeFiles/mountainsolve_gpu.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

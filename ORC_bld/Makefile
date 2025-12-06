@@ -142,26 +142,12 @@ mountainsolve_serial/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/build
 .PHONY : mountainsolve_serial/fast
 
-#=============================================================================
-# Target rules for targets named mountainsolve_gpu
-
-# Build rule for target.
-mountainsolve_gpu: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mountainsolve_gpu
-.PHONY : mountainsolve_gpu
-
-# fast build rule for target.
-mountainsolve_gpu/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/build
-.PHONY : mountainsolve_gpu/fast
-
 mountainsolve.o: mountainsolve.cpp.o
 .PHONY : mountainsolve.o
 
 # target to build an object file
 mountainsolve.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/mountainsolve.cpp.o
 .PHONY : mountainsolve.cpp.o
 
 mountainsolve.i: mountainsolve.cpp.i
@@ -170,7 +156,6 @@ mountainsolve.i: mountainsolve.cpp.i
 # target to preprocess a source file
 mountainsolve.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/mountainsolve.cpp.i
 .PHONY : mountainsolve.cpp.i
 
 mountainsolve.s: mountainsolve.cpp.s
@@ -179,7 +164,6 @@ mountainsolve.s: mountainsolve.cpp.s
 # target to generate assembly for a file
 mountainsolve.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_serial.dir/build.make CMakeFiles/mountainsolve_serial.dir/mountainsolve.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mountainsolve_gpu.dir/build.make CMakeFiles/mountainsolve_gpu.dir/mountainsolve.cpp.s
 .PHONY : mountainsolve.cpp.s
 
 optimize.o: optimize.cpp.o
@@ -214,7 +198,6 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... mountainsolve_gpu"
 	@echo "... mountainsolve_serial"
 	@echo "... optimize"
 	@echo "... mountainsolve.o"

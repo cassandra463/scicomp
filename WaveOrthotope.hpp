@@ -23,8 +23,8 @@ public:
 
     explicit WaveOrthotope(const char* filename) {
         std::ifstream is(filename, std::ios::binary);
-        if (!is) throw std::runtime_error("bad input file");
-       
+        if (!is) throw std::runtime_error("bad input file");     
+
         read(is, N);
         if (N != 2) throw std::runtime_error("only 2D supported");
 
@@ -49,7 +49,7 @@ public:
 
     void write(const char* filename) const {
         std::ofstream os(filename, std::ios::binary | std::ios::trunc);
-        if (!os) throw std::runtime_error("bad output file");
+        if (!os) throw std::runtime_error("bad output file");    
 
         write(os, N);
 
@@ -73,7 +73,6 @@ public:
     inline std::size_t interior_cells() const { return interior(); }
     inline double time() const { return t; }
 
-    // --- OpenMP-friendly step() with canonical loop bounds ---
     void step() {
         const std::size_t R = rows();
         const std::size_t C = cols();
@@ -81,7 +80,7 @@ public:
         const double* __restrict ud = u.data();
         double* __restrict lapd = lap.data();
 
-        // 1) Laplacian
+
         #pragma omp parallel for
         for (std::size_t i = 1; i < R - 1; ++i) {
             const std::size_t im1 = (i - 1) * C;
@@ -91,13 +90,12 @@ public:
             #pragma omp simd
             for (std::size_t j = 1; j < C - 1; ++j) {
                 const std::size_t k = i0 + j;
-                lapd[k] = 0.5 * (ud[im1 + j] + ud[ip1 + j] +
+                lapd[k] = 0.5 * (ud[im1 + j] + ud[ip1 + j] +     
                                  ud[i0 + (j - 1)] + ud[i0 + (j + 1)] -
                                  4.0 * ud[k]);
             }
         }
 
-        // 2) Velocity update: v += (c2*lap - c*v)*dt
         double* __restrict vd = v.data();
         #pragma omp parallel for
         for (std::size_t i = 1; i < R - 1; ++i) {
@@ -106,11 +104,11 @@ public:
             #pragma omp simd
             for (std::size_t j = 1; j < C - 1; ++j) {
                 const std::size_t k = i0 + j;
-                vd[k] += (c2 * lapd[k] - c * vd[k]) * dt;
+                vd[k] += (c2 * lapd[k] - c * vd[k]) * dt;        
             }
         }
 
-        // 3) Displacement update: u += v*dt
+
         double* __restrict udw = u.data();
         #pragma omp parallel for
         for (std::size_t i = 1; i < R - 1; ++i) {
@@ -126,7 +124,7 @@ public:
         t += dt;
     }
 
-    // --- OpenMP-friendly energy() with canonical loop bounds ---
+
     double energy() const {
         double E = 0.0;
         const std::size_t R = rows();
@@ -135,7 +133,7 @@ public:
         const double* __restrict ud = u.data();
         const double* __restrict vd = v.data();
 
-        // kinetic: 0.5 * v^2 on interior
+
         #pragma omp parallel for reduction(+:E)
         for (std::size_t i = 1; i < R - 1; ++i) {
             const std::size_t i0 = i * C;
@@ -147,7 +145,7 @@ public:
             }
         }
 
-        // vertical spring energy (i vs i+1)
+
         #pragma omp parallel for reduction(+:E)
         for (std::size_t i = 0; i < R - 1; ++i) {
             const std::size_t i0  =  i      * C;
@@ -155,19 +153,19 @@ public:
 
             #pragma omp simd reduction(+:E)
             for (std::size_t j = 1; j < C - 1; ++j) {
-                const double d = ud[i0 + j] - ud[ip1 + j];
+                const double d = ud[i0 + j] - ud[ip1 + j];       
                 E += 0.25 * d * d;
             }
         }
 
-        // horizontal spring energy (j vs j+1)
+
         #pragma omp parallel for reduction(+:E)
         for (std::size_t i = 1; i < R - 1; ++i) {
             const std::size_t i0 = i * C;
 
             #pragma omp simd reduction(+:E)
             for (std::size_t j = 0; j < C - 1; ++j) {
-                const double d = ud[i0 + j] - ud[i0 + (j + 1)];
+                const double d = ud[i0 + j] - ud[i0 + (j + 1)];  
                 E += 0.25 * d * d;
             }
         }
@@ -182,7 +180,7 @@ private:
     }
     template<class T>
     static void write(std::ofstream& os, const T& x) {
-        os.write(reinterpret_cast<const char*>(&x), sizeof(T));
+        os.write(reinterpret_cast<const char*>(&x), sizeof(T));  
     }
 };
 

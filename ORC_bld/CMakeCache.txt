@@ -188,9 +188,6 @@ MountainRange_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 MountainRange_SOURCE_DIR:STATIC=/home/cburdic1/scicomp
 
-//GPU compute capability
-NVCXX_COMPUTE_CAPABILITY:STRING=60
-
 //CXX compiler flags for OpenMP parallelization
 OpenMP_CXX_FLAGS:STRING=-mp
 

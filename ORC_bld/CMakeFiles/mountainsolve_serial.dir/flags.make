@@ -6,5 +6,5 @@ CXX_DEFINES = -DUSE_OPENMP
 
 CXX_INCLUDES = -I/home/cburdic1/scicomp/.
 
-CXX_FLAGS = -tp=haswell -Ofast -DNDEBUG -march=native -mtune=native -std=c++20
+CXX_FLAGS = -tp=haswell -Ofast -DNDEBUG -march=native -mtune=native -std=c++20 -mp
 
