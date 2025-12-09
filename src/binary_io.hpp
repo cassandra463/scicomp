@@ -63,7 +63,6 @@ T read_bytes(std::istream &s=std::cin) {
     else                          read_bytes(s, &data);
     return data;
 }
-
 template <class T>
 T try_read_bytes(std::istream &s=std::cin) { return read_bytes<T, throwing>(s); }
 

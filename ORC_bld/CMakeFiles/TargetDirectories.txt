@@ -1,4 +1,0 @@
-/home/cburdic1/scicomp/ORC_bld/CMakeFiles/optimize.dir
-/home/cburdic1/scicomp/ORC_bld/CMakeFiles/mountainsolve_serial.dir
-/home/cburdic1/scicomp/ORC_bld/CMakeFiles/edit_cache.dir
-/home/cburdic1/scicomp/ORC_bld/CMakeFiles/rebuild_cache.dir

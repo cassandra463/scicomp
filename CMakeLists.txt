@@ -1,43 +1,30 @@
-cmake_minimum_required(VERSION 3.20)
-set(CMAKE_CXX_FLAGS_RELEASE "-Ofast -DNDEBUG -march=native -mtune=native" CACHE STRING "" FORCE)
-project(MountainRange CXX)
+cmake_minimum_required(VERSION 3.23)
+project(WaveGPU LANGUAGES CXX)
 
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}")        
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_RELEASE "${CMAKE_SOURCE_DIR}")
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_DEBUG "${CMAKE_SOURCE_DIR}")  
-
+set(CMAKE_CXX_COMPILER nvc++)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CXX_EXTENSIONS OFF)
 
-if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
-  add_compile_options(-Wall -Wextra -Wpedantic)
-endif()
+# Include the source directory so headers are found
+include_directories(${CMAKE_SOURCE_DIR}/src)
 
-if(NOT CMAKE_BUILD_TYPE)
-  set(CMAKE_BUILD_TYPE "Release" CACHE STRING "Choose Release or Debug" FORCE)
-endif()
+add_executable(wavesolve_gpu
+    src/wavesolve_gpu.cpp
+    src/gpu_step.hpp
+    src/binary_io.hpp
+    src/binary_io_wo.hpp
+    src/two_d_range.hpp
+    src/cartesian_product.hpp
+)
 
-find_package(OpenMP REQUIRED)
+target_compile_options(wavesolve_gpu PRIVATE
+    -O3
+    -fast
+    -stdpar=gpu
+    -gpu=cc60
+    -Minfo=accel
+)
 
-include_directories(.)
-
-# Optimize tool
-add_executable(optimize optimize.cpp)
-target_link_libraries(optimize PRIVATE OpenMP::OpenMP_CXX)
-
-# Serial/OpenMP CPU solver
-add_executable(mountainsolve_serial mountainsolve.cpp)
-target_compile_definitions(mountainsolve_serial PUBLIC USE_OPENMP)
-target_link_libraries(mountainsolve_serial PRIVATE OpenMP::OpenMP_CXX)
-
-# Optional explicit OpenMP-perf solver on gcc/clang
-if(NOT "${CMAKE_CXX_COMPILER_ID}" STREQUAL "NVHPC")
-  add_executable(wavesolve_openmp wavesolve_openmp.cpp)
-  target_link_libraries(wavesolve_openmp PRIVATE OpenMP::OpenMP_CXX)
-
-  add_executable(mountainsolve_openmp mountainsolve.cpp)
-  target_link_libraries(mountainsolve_openmp PRIVATE OpenMP::OpenMP_CXX)
-  target_compile_definitions(mountainsolve_openmp PUBLIC USE_OPENMP)
-endif()
-
+target_link_options(wavesolve_gpu PRIVATE
+    -stdpar
+)
